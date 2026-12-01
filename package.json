@@ -108,5 +108,5 @@
     "react-native": "*",
     "react-native-web": "*"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }
