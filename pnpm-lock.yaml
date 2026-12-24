@@ -261,8 +261,8 @@ importers:
         specifier: 0.88.1
         version: 0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@types/react@19.3.0)(react@19.3.0)(supports-color@8.1.1)
       react-native-builder-bob:
-        specifier: 0.44.1
-        version: 0.44.1(supports-color@8.1.1)
+        specifier: 0.44.2
+        version: 0.44.2(supports-color@8.1.1)
       react-native-web:
         specifier: ^0.21.4
         version: 0.21.4(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -5700,8 +5700,8 @@ packages:
   react-is@19.3.1:
     resolution: {integrity: sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q==}
 
-  react-native-builder-bob@0.44.1:
-    resolution: {integrity: sha512-CqRvOdSynP27CQohCwNte6r2B8cZSZiA24Vuq3f5jloq/aQ1dlbARtuO6a7hjb7Ao06gfqlde7NuJ5oAocb6iw==}
+  react-native-builder-bob@0.44.2:
+    resolution: {integrity: sha512-5yylGTSgJK2G86pwUU2ewDU3hDwcIVyEi7rW7DdLvDkMwrqN4LTG9y3k2UNRrlb6VNKSYHnnEHjMWZb8KBAc0g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >= 26.0.0}
     hasBin: true
 
@@ -6248,11 +6248,6 @@ packages:
 
   typedarray@0.0.6:
     resolution: {integrity: sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==}
-
-  typescript@6.0.3:
-    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
-    engines: {node: '>=14.17'}
-    hasBin: true
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -12569,7 +12564,7 @@ snapshots:
 
   react-is@19.3.1: {}
 
-  react-native-builder-bob@0.44.1(supports-color@8.1.1):
+  react-native-builder-bob@0.44.2(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@babel/plugin-transform-flow-strip-types': 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
@@ -12590,7 +12585,7 @@ snapshots:
       json5: 2.2.3
       kleur: 4.1.5
       prompts: 2.4.2
-      typescript: 6.0.3
+      typescript: 7.1.2
       which: 7.0.0
       yargs: 18.2.0
     transitivePeerDependencies:
@@ -13204,8 +13199,6 @@ snapshots:
   type-fest@2.19.0: {}
 
   typedarray@0.0.6: {}
-
-  typescript@6.0.3: {}
 
   typescript@7.1.2:
     optionalDependencies:
